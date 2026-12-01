@@ -1,0 +1,202 @@
+/* Shared styles for the Home, Resume and Bio-data pages */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #243247;
+    background: #f3f6fb;
+}
+
+.site-header {
+    padding: 38px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #173b67, #2876a8);
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.site-header p {
+    margin: 8px 0 0;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(20, 40, 70, 0.08);
+}
+
+.main-nav a {
+    padding: 9px 18px;
+    color: #24415f;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: white;
+    background: #24699a;
+}
+
+.container {
+    width: min(900px, calc(100% - 32px));
+    margin: 32px auto;
+}
+
+.home-card,
+.panel {
+    padding: 26px;
+    margin-bottom: 20px;
+    background: white;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(24, 52, 84, 0.06);
+}
+
+.home-card {
+    text-align: center;
+    padding: 55px 26px;
+}
+
+.eyebrow {
+    color: #2876a8;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.home-card h2 {
+    font-size: 2rem;
+}
+
+.accent {
+    color: #2876a8;
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.button,
+button {
+    display: inline-block;
+    padding: 11px 19px;
+    border: 0;
+    border-radius: 7px;
+    color: white;
+    background: #24699a;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+    background: #174b73;
+}
+
+.button-outline {
+    color: #24699a;
+    background: white;
+    border: 1px solid #24699a;
+}
+
+.button-outline:hover {
+    color: white;
+}
+
+.text-button {
+    background: #4b647c;
+}
+
+.panel h2 {
+    margin-top: 0;
+    color: #1d5682;
+    border-bottom: 2px solid #e5edf5;
+    padding-bottom: 8px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 11px;
+    border: 1px solid #dce5ee;
+    text-align: left;
+}
+
+th {
+    color: white;
+    background: #24699a;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 24px;
+}
+
+.details-grid p {
+    margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #e7edf3;
+}
+
+.details-grid strong,
+.details-grid span {
+    display: block;
+}
+
+.details-grid strong {
+    color: #1d5682;
+    margin-bottom: 4px;
+}
+
+.right {
+    float: right;
+}
+
+footer {
+    padding: 18px;
+    text-align: center;
+    color: white;
+    background: #173b67;
+}
+
+@media (max-width: 600px) {
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-card h2 {
+        font-size: 1.6rem;
+    }
+
+    .right {
+        float: none;
+        display: block;
+        margin-top: 8px;
+    }
+}
