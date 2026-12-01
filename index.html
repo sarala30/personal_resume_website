@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>My Personal Website</h1>
+        <p>Resume and Bio-data</p>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+    </nav>
+
+    <main class="container home-card">
+        <p class="eyebrow">WELCOME</p>
+        <h2>Hello! I am <span class="accent">Sarala</span></h2>
+        <p>
+            Welcome to my personal website. This website contains my resume
+            and bio-data.
+        </p>
+        <div class="button-row">
+            <a class="button" href="resume.html">View Resume</a>
+            <a class="button button-outline" href="biodata.html">View Bio-data</a>
+        </div>
+        <button class="text-button" type="button" onclick="welcomeMessage()">
+            Click for a welcome message
+        </button>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sarala. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
